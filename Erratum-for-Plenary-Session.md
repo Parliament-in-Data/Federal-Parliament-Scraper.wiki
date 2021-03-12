@@ -42,16 +42,6 @@ Sometimes things go wrong with the reports of the Plenary Session.
 
 # Session 54
 
-## Meeting 228
-**Report:** [https://www.dekamer.be/doc/PCRI/html/54/ip228x.html](https://www.dekamer.be/doc/PCRI/html/54/ip228x.html)
-
-**Identified Reason:** Parser related
-
-- Vote number 1 is incorrectly confused for vote number 2 by the parser, probably this is an issue in the parser so issue #11 was opened.
-
-**Consequences:**
-- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
-
 ## Meeting 209
 **Report:** [https://www.dekamer.be/doc/PCRI/html/54/ip209x.html](https://www.dekamer.be/doc/PCRI/html/54/ip209x.html)
 
