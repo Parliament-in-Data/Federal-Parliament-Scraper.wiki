@@ -32,16 +32,6 @@ Sometimes things go wrong with the reports of the Plenary Session.
 
 # Session 54
 
-## Meeting 259
-**Report:** [https://www.dekamer.be/doc/PCRI/html/54/ip259x.html](https://www.dekamer.be/doc/PCRI/html/54/ip259x.html)
-
-**Identified Reason:** Parser related
-
-- Vote 6 is incorrectly reported in the body of the meeting notes as having 14 abstentions instead of 7. However the number of votes does seem to be correct in the appendix detailing the name votes, probably this is an issue in the parser so issue #11 was opened.
-
-**Consequences:**
-- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
-
 ## Meeting 228
 **Report:** [https://www.dekamer.be/doc/PCRI/html/54/ip228x.html](https://www.dekamer.be/doc/PCRI/html/54/ip228x.html)
 
@@ -82,23 +72,3 @@ Sometimes things go wrong with the reports of the Plenary Session.
 
 **Consequences:**
 - The votes in this meeting can be trusted as correct.
-
-## Meeting 78
-**Report:** [https://www.dekamer.be/doc/PCRI/html/53/ip078x.html](https://www.dekamer.be/doc/PCRI/html/53/ip078x.html)
-
-**Identified Reason:** Parser related
-
-- Vote number 13 somehow has double the number of abstentions... however this seems to be correct in the report, probably this is an issue in the parser so issue #11 was opened.
-
-**Consequences:**
-- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
-
-## Meeting 61
-**Report:** [https://www.dekamer.be/doc/PCRI/html/53/ip061x.html](https://www.dekamer.be/doc/PCRI/html/53/ip061x.html)
-
-**Identified Reason:** Parser related
-
-- Vote number 16 somehow has double the number of abstentions... however this seems to be correct in the report, probably this is an issue in the parser so issue #11 was opened.
-
-**Consequences:**
-- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
