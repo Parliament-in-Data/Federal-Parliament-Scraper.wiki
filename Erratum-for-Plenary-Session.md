@@ -71,3 +71,33 @@ Sometimes things go wrong with the reports of the Plenary Session.
 
 **Consequences:**
 - The votes in this meeting can be trusted as correct.
+
+# Session 53
+## Meeting 193
+**Report:** [https://www.dekamer.be/doc/PCRI/html/53/ip193x.html](https://www.dekamer.be/doc/PCRI/html/53/ip193x.html)
+
+**Identified Reason:** Mistake in the report
+
+- For vote 10 the number of "abstention" voters is misreported in the body of the meeting notes, however it does seem to be correct in the name vote appendix.
+
+**Consequences:**
+- The votes in this meeting can be trusted as correct.
+
+## Meeting 78
+**Report:** [https://www.dekamer.be/doc/PCRI/html/53/ip078x.html](https://www.dekamer.be/doc/PCRI/html/53/ip078x.html)
+
+**Identified Reason:** Parser related
+
+- Vote number 13 somehow has double the number of abstentions... however this seems to be correct in the report, probably this is an issue in the parser so issue #11 was opened.
+
+**Consequences:**
+- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
+
+## Meeting 61
+**Report:** [https://www.dekamer.be/doc/PCRI/html/53/ip061x.html](https://www.dekamer.be/doc/PCRI/html/53/ip061x.html)
+**Identified Reason:** Parser related
+
+- Vote number 16 somehow has double the number of abstentions... however this seems to be correct in the report, probably this is an issue in the parser so issue #11 was opened.
+
+**Consequences:**
+- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
