@@ -30,6 +30,16 @@ Sometimes things go wrong with the reports of the Plenary Session.
 **Consequences:**
 - The votes in this meeting can be trusted as correct.
 
+## Meeting 67
+**Report:** [https://www.dekamer.be/doc/PCRI/html/55/ip067x.html](https://www.dekamer.be/doc/PCRI/html/55/ip067x.html)
+
+**Identified Reason:** Mistake in report
+
+- Vote 1 is reported as having 51 no votes. However the name votes are missing from the appendix for "no".
+
+**Consequences:**
+- The votes in this meeting can be trusted as correct.
+
 # Session 54
 
 ## Meeting 228
