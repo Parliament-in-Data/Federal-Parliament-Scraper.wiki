@@ -40,7 +40,17 @@ Sometimes things go wrong with the reports of the Plenary Session.
 - Vote 6 is incorrectly reported in the body of the meeting notes as having 14 abstentions instead of 7. However the number of votes does seem to be correct in the appendix detailing the name votes, probably this is an issue in the parser so issue #11 was opened.
 
 **Consequences:**
-- The votes output by the parser **should not be trusted while issue #11 is not resolved**.
+- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
+
+## Meeting 228
+**Report:** [https://www.dekamer.be/doc/PCRI/html/54/ip228x.html](https://www.dekamer.be/doc/PCRI/html/54/ip228x.html)
+
+**Identified Reason:** Parser related
+
+- Vote number 1 is incorrectly confused for vote number 2 by the parser, probably this is an issue in the parser so issue #11 was opened.
+
+**Consequences:**
+- The votes output by the parser for this meeting **should not be trusted while issue #11 is not resolved**.
 
 ## Meeting 209
 **Report:** [https://www.dekamer.be/doc/PCRI/html/54/ip209x.html](https://www.dekamer.be/doc/PCRI/html/54/ip209x.html)
