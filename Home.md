@@ -1,1 +1,3 @@
-Welcome to the Federal-Parliament-Scraper wiki!
+The Federal Parliament Scraper was implemented in Python using the BeautifulSoup4 library. It scrapes the public HTML-format reports published by the Parliament at [dekamer.be](https://dekamer.be) and processes these into Python classes.
+
+Through the automated processing of the reports, we have discovered a few inconsistencies over the course of the years which we list on the [Erratum page](Erratum-for-Plenary-Session).
